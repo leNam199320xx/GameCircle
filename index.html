@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Game Quả Bóng Ăn Bóng - Phaser</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body {margin:0; background:#111; color:#eee; font-family:system-ui;}
+    #game-container {text-align:center;}
+    .info {position:fixed; top:8px; left:8px; background:rgba(0,0,0,.4); padding:6px 10px; border-radius:6px; font-size:14px;}
+    a {color:#8cf}
+  </style>
+  <!-- Phaser CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.70.0/dist/phaser.min.js"></script>
+</head>
+<body>
+<div id="game-container"></div>
+<div class="info">
+  Di chuyển: WASD / Mũi tên | Tốc độ phụ thuộc kích thước<br>
+  Ăn bóng nhỏ để lớn. Đụng bóng lớn sẽ vỡ thành 2 nửa.<br>
+  Hai nửa có thể nhập lại khi chạm nhau sau thời gian hồi.<br>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/phaser@3.70.0/dist/phaser.min.js"></script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

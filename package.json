@@ -1,0 +1,13 @@
+{
+  "name": "phaser-ball-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mini server + Phaser ball growth game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx http-server ."
+  },
+  "author": "",
+  "license": "ISC"
+}
